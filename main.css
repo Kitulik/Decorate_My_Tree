@@ -28,11 +28,6 @@ body {
     outline: 3px dashed gold;
 }
 
-.outline {
-    background: transparent;
-    color: inherit;
-}
-
 .gift {
     position: absolute;
     width: 10%;
@@ -45,4 +40,64 @@ body {
  
 #tree.placing .gift {
     pointer-events: none;
+}
+
+button {
+    width: 200px;
+    height: 50px;
+    border-radius: 10px;
+    border: 4px rgb(238, 43, 43) solid;
+    background-color: rgb(40, 122, 2);
+    color: aliceblue;
+    font-size: large;
+}
+
+button:hover {
+    border: 4px rgb(59, 185, 0) solid;
+    background-color: rgb(238, 43, 43);
+    cursor: pointer;
+}
+
+#center {
+    justify-items: center;
+}
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color: green;
+    background: #e5f3e9;
+}
+
+#readBox {
+    width: 500px;
+    border: 4px rgb(238, 43, 43) solid;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+#writeBox {
+    width: 500px;
+    border: 4px rgb(238, 43, 43) solid;
+    border-radius: 20px;
+    padding: 10px;
 }

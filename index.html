@@ -10,22 +10,23 @@
 
 <dialog id="writeBox">
     <form id="form">
-        <h2>gimme gift >:]</h2>
+        <h2>Gimme gift >:]</h2>
 
-        <p>pick a gift:</p>
+        <p>pick an ornament:</p>
+        <div id="center">
         <div id="picker">
             <label><input type="radio" name="gift" value="gift1.png" checked><img src="gift1.png" alt="Gift 1"></label>
             <label><input type="radio" name="gift" value="gift2.png"><img src="gift2.png" alt="Gift 2"></label>
             <label><input type="radio" name="gift" value="gift3.png"><img src="gift3.png" alt="Gift 3"></label>
-        </div>
+        </div></div>
 
-        <label for="nameInput">your name</label>
+        <label for="nameInput">Your name</label><br>
         <input id="nameInput" type="text" maxlength="30" required>
-
-        <label for="messageInput">your message</label>
+        <br>
+        <label for="messageInput">Your message</label><br>
         <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
 
-        <p class="note">everyone who visits this page can read your message :]</p>
+        <p class="note">Everyone who visits this page can read your message :]</p>
 
         <button type="submit">hang gift on tree :D</button>
         <button type="button" id="formCancel" class="outline">cancel</button>
@@ -41,7 +42,7 @@
 
 <body>
     <h1>Send me a message!</h1>
-    <p>0 messages!</p>
+    <p id="count">gifts: 0</p>
     <p id="hint" hidden>tap the tree where you want your gift!</p>
     <div id="tree">
         <img id="treeImage" src="images/tree.png" alt="tree for ornaments">
